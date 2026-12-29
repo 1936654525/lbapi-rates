@@ -17,7 +17,7 @@ header nav a:hover{color:#fff;text-decoration:none}
 .hero h1{font-size:34px;line-height:1.25;margin:8px 0 14px;color:#fff}
 .hero h1 span{color:#fb923c}
 .hero p{color:#cbd5e1;margin:0 0 10px}
-.hero img{width:100%;max-width:310px;border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.5);justify-self:center}
+.hero img{width:100%;max-width:360px;height:auto;border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.5);justify-self:center}
 .eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#fdba74}
 .stats{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 0}
 .stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:8px 12px;color:#e2e8f0;font-size:13px}
