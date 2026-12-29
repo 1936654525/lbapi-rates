@@ -1,0 +1,50 @@
+:root{--ink:#111827;--mut:#5b6b7c;--line:#e5e7eb;--bg:#f6f8fb;--acc:#f97316;--acc2:#fb923c;--dark:#0b1220}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#c2410c;text-decoration:none}
+a:hover{text-decoration:underline}
+header{background:var(--dark);border-bottom:4px solid var(--acc)}
+header .in{max-width:1040px;margin:0 auto;padding:12px 22px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+header .brand{color:#fff;font-weight:800;font-size:18px;margin-right:auto;text-decoration:none}
+header .brand span{color:#fb923c}
+header nav{display:flex;gap:16px;flex-wrap:wrap}
+header nav a{color:#cbd5e1;font-size:14px}
+header nav a:hover{color:#fff;text-decoration:none}
+.wrap{max-width:940px;margin:0 auto;padding:0 22px 70px}
+.hero{background:radial-gradient(800px 420px at 88% 0%,rgba(249,115,22,.28),transparent 60%),linear-gradient(135deg,#0b1220,#111827);color:#e5e7eb;border-radius:18px;margin:26px 0 30px;padding:34px;display:grid;grid-template-columns:1.25fr .75fr;gap:26px;align-items:center}
+.hero.slim{grid-template-columns:1fr}
+.hero h1{font-size:34px;line-height:1.25;margin:8px 0 14px;color:#fff}
+.hero h1 span{color:#fb923c}
+.hero p{color:#cbd5e1;margin:0 0 10px}
+.hero img{width:100%;max-width:310px;border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.5);justify-self:center}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#fdba74}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 0}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:8px 12px;color:#e2e8f0;font-size:13px}
+.stat b{color:#fff;font-size:15px}
+.cta{display:inline-block;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0b1220;text-decoration:none;font-weight:800;padding:11px 18px;border-radius:999px;margin:10px 8px 0 0}
+.cta:hover{text-decoration:none;filter:brightness(1.05)}
+.cta.ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.25)}
+main h1{font-size:30px;line-height:1.35;margin:26px 0 10px}
+main h2{font-size:20px;line-height:1.45;margin:34px 0 10px;padding-top:16px;border-top:1px solid var(--line)}
+main h3{font-size:16.5px;margin:22px 0 6px}
+.lead{font-size:17px;color:var(--mut);margin:0 0 22px}
+p,li{color:#2b3a4a}
+ul,ol{margin:8px 0 10px 22px;padding:0}
+li{margin:4px 0}
+code{background:#eef2f7;border:1px solid #dde5ee;border-radius:5px;padding:1px 6px;font:14px/1.5 ui-monospace,Consolas,monospace}
+pre{background:#0f172a;color:#e2e8f0;padding:14px 16px;border-radius:10px;overflow:auto;font:13.5px/1.65 ui-monospace,Consolas,monospace}
+pre code{background:none;border:0;padding:0;color:inherit}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:14px;background:#fff}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700}
+.note{background:#fff;border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:0 10px 10px 0;padding:12px 16px;margin:18px 0;font-size:15px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:18px 0}
+.related{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:30px 0}
+.related h2{border:0;margin:0 0 8px;padding:0;font-size:16px}
+.related ul{margin:6px 0 0 20px}
+.tags{font-size:13px;color:var(--mut);margin-top:26px;line-height:2}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;font-size:13px;color:var(--mut);text-align:center}
+footer a{color:var(--mut)}
+.badge{display:inline-block;background:#fff7ed;color:#c2410c;border:1px solid #fed7aa;border-radius:999px;padding:2px 10px;font-size:12px;margin-right:6px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:26px}.hero h1{font-size:28px}.hero img{max-width:250px}main h1{font-size:26px}header .in{padding:10px 16px}header nav{gap:10px}}
